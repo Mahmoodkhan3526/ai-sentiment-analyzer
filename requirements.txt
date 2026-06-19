@@ -1,0 +1,18 @@
+# AI Sentiment Analyzer — Requirements
+# No external libraries needed!
+# All libraries below are built into Python 3.x
+
+# re          — built-in (text cleaning with regex)
+# json        — built-in (saving history)
+# csv         — built-in (exporting results)
+# os          — built-in (file operations)
+# datetime    — built-in (timestamps)
+# collections — built-in (Counter for word frequency)
+
+# Python version required:
+# Python >= 3.6
+
+# Optional — for advanced NLP (not used in this project):
+# pip install textblob       # Pre-built sentiment library
+# pip install nltk           # Natural Language Toolkit
+# pip install transformers   # HuggingFace AI models
